@@ -59,8 +59,8 @@
 ## 🌍 Upstream contributions
 
 <p align="left">
-  <img src="https://img.shields.io/badge/merged_upstream-142-0E7C6B?style=for-the-badge&labelColor=0B1020" alt="142 merged upstream" />
-  <img src="https://img.shields.io/badge/in_review-16-4F46E5?style=for-the-badge&labelColor=0B1020" alt="16 in review" />
+  <img src="https://img.shields.io/badge/merged_upstream-159-0E7C6B?style=for-the-badge&labelColor=0B1020" alt="159 merged upstream" />
+  <img src="https://img.shields.io/badge/in_review-18-4F46E5?style=for-the-badge&labelColor=0B1020" alt="18 in review" />
   <img src="https://img.shields.io/badge/shipped_to-Apache_·_Python_·_Netty_·_Google_·_Elastic-7C3AED?style=for-the-badge&labelColor=0B1020" alt="Shipped to Apache, Python, Netty, Google and Elastic projects" />
 </p>
 
@@ -70,26 +70,31 @@ Every typing change is verified the same way before it goes out: `stubtest` agai
 
 | Project | Merged | In review |
 | --- | ---: | ---: |
-| [Apache Camel](https://github.com/apache/camel/pulls?q=is%3Apr+author%3ADhairya-007) | 120 | — |
+| [Apache Camel](https://github.com/apache/camel/pulls?q=is%3Apr+author%3ADhairya-007) | 130 | — |
 | [drift](https://github.com/simolus3/drift/pulls?q=is%3Apr+author%3ADhairya-007) | 5 | — |
 | [typeshed](https://github.com/python/typeshed/pulls?q=is%3Apr+author%3ADhairya-007) | 4 | 4 |
+| [Apache Superset](https://github.com/apache/superset/pulls?q=is%3Apr+author%3ADhairya-007) | 4 | 1 |
 | [the PEPs](https://github.com/python/peps/pulls?q=is%3Apr+author%3ADhairya-007) | 3 | — |
 | [Netty](https://github.com/netty/netty/pulls?q=is%3Apr+author%3ADhairya-007) | 2 | — |
 | [Micronaut](https://github.com/micronaut-projects/micronaut-core/pulls?q=is%3Apr+author%3ADhairya-007) | 2 | 2 |
 | [Elasticsearch](https://github.com/elastic/elasticsearch/pulls?q=is%3Apr+author%3ADhairya-007) | 1 | 1 |
-| [more-itertools](https://github.com/more-itertools/more-itertools/pulls?q=is%3Apr+author%3ADhairya-007) | 1 | 1 |
 | [shelf](https://github.com/dart-lang/shelf/pulls?q=is%3Apr+author%3ADhairya-007) | 1 | 1 |
+| [more-itertools](https://github.com/more-itertools/more-itertools/pulls?q=is%3Apr+author%3ADhairya-007) | 1 | — |
 | [Quarkus](https://github.com/quarkusio/quarkus/pulls?q=is%3Apr+author%3ADhairya-007) | 1 | — |
 | [Home Assistant](https://github.com/home-assistant/core/pulls?q=is%3Apr+author%3ADhairya-007) | 1 | — |
 | [native](https://github.com/dart-lang/native/pulls?q=is%3Apr+author%3ADhairya-007) | 1 | — |
+| [Apache Libcloud](https://github.com/apache/libcloud/pulls?q=is%3Apr+author%3ADhairya-007) | 1 | — |
+| [PyIceberg](https://github.com/apache/iceberg-python/pulls?q=is%3Apr+author%3ADhairya-007) | 1 | — |
+| [Apache APISIX](https://github.com/apache/apisix/pulls?q=is%3Apr+author%3ADhairya-007) | 1 | — |
+| [Apache Dubbo](https://github.com/apache/dubbo/pulls?q=is%3Apr+author%3ADhairya-007) | — | 2 |
 | [CPython](https://github.com/python/cpython/pulls?q=is%3Apr+author%3ADhairya-007) | — | 1 |
 | [better-ajv-errors](https://github.com/atlassian/better-ajv-errors/pulls?q=is%3Apr+author%3ADhairya-007) | — | 2 |
 | [eslint-plugin-vitest](https://github.com/vitest-dev/eslint-plugin-vitest/pulls?q=is%3Apr+author%3ADhairya-007) | — | 2 |
 | [intl (dart-lang/i18n)](https://github.com/dart-lang/i18n/pulls?q=is%3Apr+author%3ADhairya-007) | — | 1 |
 | [dart-lang/tools](https://github.com/dart-lang/tools/pulls?q=is%3Apr+author%3ADhairya-007) | — | 1 |
-| **Total** | **142** | **16** |
+| **Total** | **159** | **18** |
 
-Every PR is public and verifiable: [all merged](https://github.com/search?q=author%3ADhairya-007+is%3Apr+is%3Amerged+-user%3ADhairya-007&type=pullrequests) · [all in review](https://github.com/search?q=author%3ADhairya-007+is%3Apr+is%3Aopen+-user%3ADhairya-007&type=pullrequests). Counts as of **25 Nov 2026**.
+Every PR is public and verifiable: [all merged](https://github.com/search?q=author%3ADhairya-007+is%3Apr+is%3Amerged+-user%3ADhairya-007&type=pullrequests) · [all in review](https://github.com/search?q=author%3ADhairya-007+is%3Apr+is%3Aopen+-user%3ADhairya-007&type=pullrequests). Counts as of **12 Dec 2026**.
 
 ---
 
