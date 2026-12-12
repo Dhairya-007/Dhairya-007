@@ -360,6 +360,7 @@ flowchart LR
 | Project | What it is | Stack | Links |
 | --- | --- | --- | --- |
 | **lights-out** | Formula 1 races replayed in the browser in 3D, with real engine sound, team radio, and the race story found automatically from timing data. | Three.js · Web Audio · OpenF1 | [Live](https://dhairya-007.github.io/lights-out/) · [Code](https://github.com/Dhairya-007/lights-out) |
+| **toolbay** | 100 image, video, maths and developer tools that run entirely on your machine, in a browser tab or as a desktop app. No uploads, no account, no file size limit. | TypeScript · Rust | [Live](https://toolbay.dev) · [Code](https://github.com/Dhairya-007/toolbay) |
 | **billber** | Split shared expenses in three taps. No account, no server, works offline. | TypeScript · PWA | [Code](https://github.com/Dhairya-007/billber) |
 | **ochre-pass-rally** | A 3D rally game in Python: career mode, AI rivals, online multiplayer, four generated stages, physically based rendering. | Python · Panda3D | [Code](https://github.com/Dhairya-007/ochre-pass-rally) |
 | **Detonate the Bomb** | A browser puzzle game: 50 hand-built levels, instruction-driven gameplay, timer, scoring and level progression, all client-side. | Next.js · TypeScript · CSS3 | [Live](https://detonatebomb.netlify.app/) · [Code](https://github.com/Dhairya-007/detonator) |
