@@ -3,9 +3,9 @@
   Lives at github.com/Dhairya-007/Dhairya-007 — this file renders on the profile page.
 
   Positioning, in priority order:
-    1. Upstream contributor — 142 changes merged into Apache Camel, Elasticsearch,
-       Netty, Quarkus, Micronaut, Home Assistant, typeshed, the PEPs and Google's
-       Dart repos. This is the rarest thing here, so it leads.
+    1. Upstream contributor — 159 changes merged into Apache Camel, Superset,
+       Libcloud, PyIceberg, APISIX, Elasticsearch, Netty, Quarkus, Micronaut,
+       Home Assistant, typeshed, the PEPs and Google's Dart repos. This is the rarest thing here, so it leads.
     2. Maintainer — lattice (Flutter data grid, on pub.dev) and datagrid-core.
     3. Primary developer on SyncIT at Halma.
     4. Everything else.
@@ -20,7 +20,10 @@
     - PR counts are live-verifiable:
         merged:    gh api -X GET search/issues -f q='author:Dhairya-007 type:pr is:merged' --paginate
         in review: gh api -X GET search/issues -f q='author:Dhairya-007 type:pr is:open'   --paginate
-      Exclude repos under Dhairya-007/ — only upstream counts. Update the "as of" date.
+      Add -user:Dhairya-007 to both queries — only upstream counts. Also leave out
+      PRs to friends' personal repos (e.g. nest-tenentify-workspace); the table
+      lists public projects only. Update the "as of" date and every headline
+      number (typing line, stats row, short version, About, Right now).
     - Pin these six: lattice, agent-harness, rag-service, datagrid-core,
       voiceagent, lights-out (profile -> Customize your pins).
     - Add the lattice web demo link here once GitHub Pages is live.
