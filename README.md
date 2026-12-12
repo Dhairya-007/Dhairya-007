@@ -32,7 +32,7 @@
 
 <p align="center">
   <a href="https://github.com/search?q=author%3ADhairya-007+is%3Apr+is%3Amerged+-user%3ADhairya-007&type=pullrequests">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3400&pause=900&color=7C3AED&center=true&vCenter=true&width=760&lines=142+changes+merged+into+Apache+Camel%2C+Elasticsearch%2C+Netty;I+hunt+the+bugs+a+project%27s+CI+structurally+cannot+catch;Maintainer+of+lattice+%E2%80%94+a+free+data+grid+for+Flutter;Full-stack+engineer+at+Halma+plc+%C2%B7+Angular+%C2%B7+NestJS+%C2%B7+Kafka;Primary+dev+on+SyncIT+%E2%80%94+Flutter+for+gas-detection+hardware;I+build+LLM+agents+and+automation+into+the+stack" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3400&pause=900&color=7C3AED&center=true&vCenter=true&width=760&lines=159+changes+merged+into+Apache+Camel%2C+Superset%2C+Elasticsearch;I+hunt+the+bugs+a+project%27s+CI+structurally+cannot+catch;Maintainer+of+lattice+%E2%80%94+a+free+data+grid+for+Flutter;Full-stack+engineer+at+Halma+plc+%C2%B7+Angular+%C2%B7+NestJS+%C2%B7+Kafka;Primary+dev+on+SyncIT+%E2%80%94+Flutter+for+gas-detection+hardware;I+build+LLM+agents+and+automation+into+the+stack" alt="Typing intro" />
   </a>
 </p>
 
@@ -45,14 +45,14 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="25%"><b>142</b><br/><sub>changes merged<br/>into upstream projects</sub></td>
-    <td align="center" width="25%"><b>12</b><br/><sub>projects, incl. Apache<br/>Python, Netty, Google</sub></td>
+    <td align="center" width="25%"><b>159</b><br/><sub>changes merged<br/>into upstream projects</sub></td>
+    <td align="center" width="25%"><b>16</b><br/><sub>projects, incl. Apache<br/>Python, Netty, Google</sub></td>
     <td align="center" width="25%"><b>2</b><br/><sub>open-source libraries<br/>published and maintained</sub></td>
     <td align="center" width="25%"><b>3</b><br/><sub>platforms I ship<br/>a product on</sub></td>
   </tr>
 </table>
 
-> **The short version.** I'm a full-stack engineer at Halma plc, and in my own time I hunt one class of bug on purpose: the kind a project's CI **structurally cannot catch**. A default hidden behind `**kwargs` that `stubtest` has no parameter to compare against. A log line whose placeholders outnumber its arguments. A hand-written catalog entry that drifts from the enum it describes. A format string that throws the moment debug logging is switched on. Linters do not look there, so the defects sit in released code for years. **142 of those are now fixed in Apache Camel, Elasticsearch, Netty, Quarkus, Home Assistant and friends.**
+> **The short version.** I'm a full-stack engineer at Halma plc, and in my own time I hunt one class of bug on purpose: the kind a project's CI **structurally cannot catch**. A default hidden behind `**kwargs` that `stubtest` has no parameter to compare against. A log line whose placeholders outnumber its arguments. A hand-written catalog entry that drifts from the enum it describes. A format string that throws the moment debug logging is switched on. Linters do not look there, so the defects sit in released code for years. **159 of those are now fixed in Apache Camel, Apache Superset, Elasticsearch, Netty, Quarkus, Home Assistant and friends.**
 
 ---
 
@@ -135,7 +135,7 @@ The agent systems I build at work live in a private codebase, so here are the sa
 
 I'm a **full-stack engineer** at **Halma plc**, building the whole path: PostgreSQL schemas and NestJS services at the back, Kafka and Redis in the middle, Angular and Next.js dashboards at the front, and Docker/Kubernetes underneath it all.
 
-Outside of work, I do two things. I **contribute upstream** — 142 changes merged into Apache Camel, Elasticsearch, Netty, Quarkus, Home Assistant and the Python and Dart ecosystems, all of one kind: the defect a project's own tooling cannot see. And I **maintain libraries** that fill a gap I hit myself — [lattice](https://github.com/Dhairya-007/lattice), a data grid for Flutter that doesn't need a licence key, and [datagrid-core](https://github.com/Dhairya-007/datagrid-core), the same engine headless for TypeScript.
+Outside of work, I do two things. I **contribute upstream** — 159 changes merged into Apache Camel, Apache Superset, Elasticsearch, Netty, Quarkus, Home Assistant and the Python and Dart ecosystems, all of one kind: the defect a project's own tooling cannot see. And I **maintain libraries** that fill a gap I hit myself — [lattice](https://github.com/Dhairya-007/lattice), a data grid for Flutter that doesn't need a licence key, and [datagrid-core](https://github.com/Dhairya-007/datagrid-core), the same engine headless for TypeScript.
 
 The half of my day job I'm most interested in is **AI in the engineering loop**. I've built a custom **LLM agent harness** and **n8n** automation that my team uses daily, and I work with RAG, vector search and agentic frameworks like BMAD and GSD. Not models — systems: the orchestration, the tool layer, the retrieval, and the glue that makes an agent useful instead of impressive.
 
@@ -527,7 +527,7 @@ flowchart LR
 ## 🌱 Right now
 
 - 🧮 **Growing [lattice](https://github.com/Dhairya-007/lattice) past 1.0.** A web demo, more grid features, and the long tail of things people actually need from a data grid once they start using it in anger.
-- 🌍 **Contributing upstream, one CI blind spot at a time.** 142 changes merged into Apache Camel, Elasticsearch, Quarkus, Home Assistant, typeshed, the PEPs, Netty, Micronaut, more-itertools, drift and the Dart SDK repos — each one a defect the project's own linters and test suites could not reach — and 16 more in review.
+- 🌍 **Contributing upstream, one CI blind spot at a time.** 159 changes merged into Apache Camel, Superset, Libcloud, PyIceberg, APISIX, Elasticsearch, Quarkus, Home Assistant, typeshed, the PEPs, Netty, Micronaut, more-itertools, drift and the Dart SDK repos — each one a defect the project's own linters and test suites could not reach — and 18 more in review.
 - 🤖 **Building agentic tooling into daily engineering.** n8n orchestration, a custom LLM agent harness, and frameworks like BMAD and GSD — the goal is an agent that reliably finishes a task, not one that demos well.
 - 🔍 **Going deeper on RAG and retrieval.** Chunking strategies, hybrid search and rank fusion, and how much context is actually worth paying for — most of it ends up in [rag-service](https://github.com/Dhairya-007/rag-service).
 - 📡 **Growing SyncIT past its MVP.** Two product variants on one Melos monorepo, a shared core package, a log-parsing SDK, and the device communication layer underneath both.
