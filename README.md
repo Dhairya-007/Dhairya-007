@@ -3,9 +3,9 @@
   Lives at github.com/Dhairya-007/Dhairya-007 — this file renders on the profile page.
 
   Positioning, in priority order:
-    1. Upstream contributor — 142 changes merged into Apache Camel, Elasticsearch,
-       Netty, Quarkus, Micronaut, Home Assistant, typeshed, the PEPs and Google's
-       Dart repos. This is the rarest thing here, so it leads.
+    1. Upstream contributor — 159 changes merged into Apache Camel, Superset,
+       Libcloud, PyIceberg, APISIX, Elasticsearch, Netty, Quarkus, Micronaut,
+       Home Assistant, typeshed, the PEPs and Google's Dart repos. This is the rarest thing here, so it leads.
     2. Maintainer — lattice (Flutter data grid, on pub.dev) and datagrid-core.
     3. Primary developer on SyncIT at Halma.
     4. Everything else.
@@ -20,7 +20,10 @@
     - PR counts are live-verifiable:
         merged:    gh api -X GET search/issues -f q='author:Dhairya-007 type:pr is:merged' --paginate
         in review: gh api -X GET search/issues -f q='author:Dhairya-007 type:pr is:open'   --paginate
-      Exclude repos under Dhairya-007/ — only upstream counts. Update the "as of" date.
+      Add -user:Dhairya-007 to both queries — only upstream counts. Also leave out
+      PRs to friends' personal repos (e.g. nest-tenentify-workspace); the table
+      lists public projects only. Update the "as of" date and every headline
+      number (typing line, stats row, short version, About, Right now).
     - Pin these six: lattice, agent-harness, rag-service, datagrid-core,
       voiceagent, lights-out (profile -> Customize your pins).
     - Add the lattice web demo link here once GitHub Pages is live.
@@ -32,7 +35,7 @@
 
 <p align="center">
   <a href="https://github.com/search?q=author%3ADhairya-007+is%3Apr+is%3Amerged+-user%3ADhairya-007&type=pullrequests">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3400&pause=900&color=7C3AED&center=true&vCenter=true&width=760&lines=142+changes+merged+into+Apache+Camel%2C+Elasticsearch%2C+Netty;I+hunt+the+bugs+a+project%27s+CI+structurally+cannot+catch;Maintainer+of+lattice+%E2%80%94+a+free+data+grid+for+Flutter;Full-stack+engineer+at+Halma+plc+%C2%B7+Angular+%C2%B7+NestJS+%C2%B7+Kafka;Primary+dev+on+SyncIT+%E2%80%94+Flutter+for+gas-detection+hardware;I+build+LLM+agents+and+automation+into+the+stack" alt="Typing intro" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3400&pause=900&color=7C3AED&center=true&vCenter=true&width=760&lines=159+changes+merged+into+Apache+Camel%2C+Superset%2C+Elasticsearch;I+hunt+the+bugs+a+project%27s+CI+structurally+cannot+catch;Maintainer+of+lattice+%E2%80%94+a+free+data+grid+for+Flutter;Full-stack+engineer+at+Halma+plc+%C2%B7+Angular+%C2%B7+NestJS+%C2%B7+Kafka;Primary+dev+on+SyncIT+%E2%80%94+Flutter+for+gas-detection+hardware;I+build+LLM+agents+and+automation+into+the+stack" alt="Typing intro" />
   </a>
 </p>
 
@@ -45,22 +48,22 @@
 
 <table align="center">
   <tr>
-    <td align="center" width="25%"><b>142</b><br/><sub>changes merged<br/>into upstream projects</sub></td>
-    <td align="center" width="25%"><b>12</b><br/><sub>projects, incl. Apache<br/>Python, Netty, Google</sub></td>
+    <td align="center" width="25%"><b>159</b><br/><sub>changes merged<br/>into upstream projects</sub></td>
+    <td align="center" width="25%"><b>16</b><br/><sub>projects, incl. Apache<br/>Python, Netty, Google</sub></td>
     <td align="center" width="25%"><b>2</b><br/><sub>open-source libraries<br/>published and maintained</sub></td>
     <td align="center" width="25%"><b>3</b><br/><sub>platforms I ship<br/>a product on</sub></td>
   </tr>
 </table>
 
-> **The short version.** I'm a full-stack engineer at Halma plc, and in my own time I hunt one class of bug on purpose: the kind a project's CI **structurally cannot catch**. A default hidden behind `**kwargs` that `stubtest` has no parameter to compare against. A log line whose placeholders outnumber its arguments. A hand-written catalog entry that drifts from the enum it describes. A format string that throws the moment debug logging is switched on. Linters do not look there, so the defects sit in released code for years. **142 of those are now fixed in Apache Camel, Elasticsearch, Netty, Quarkus, Home Assistant and friends.**
+> **The short version.** I'm a full-stack engineer at Halma plc, and in my own time I hunt one class of bug on purpose: the kind a project's CI **structurally cannot catch**. A default hidden behind `**kwargs` that `stubtest` has no parameter to compare against. A log line whose placeholders outnumber its arguments. A hand-written catalog entry that drifts from the enum it describes. A format string that throws the moment debug logging is switched on. Linters do not look there, so the defects sit in released code for years. **159 of those are now fixed in Apache Camel, Apache Superset, Elasticsearch, Netty, Quarkus, Home Assistant and friends.**
 
 ---
 
 ## 🌍 Upstream contributions
 
 <p align="left">
-  <img src="https://img.shields.io/badge/merged_upstream-142-0E7C6B?style=for-the-badge&labelColor=0B1020" alt="142 merged upstream" />
-  <img src="https://img.shields.io/badge/in_review-16-4F46E5?style=for-the-badge&labelColor=0B1020" alt="16 in review" />
+  <img src="https://img.shields.io/badge/merged_upstream-159-0E7C6B?style=for-the-badge&labelColor=0B1020" alt="159 merged upstream" />
+  <img src="https://img.shields.io/badge/in_review-18-4F46E5?style=for-the-badge&labelColor=0B1020" alt="18 in review" />
   <img src="https://img.shields.io/badge/shipped_to-Apache_·_Python_·_Netty_·_Google_·_Elastic-7C3AED?style=for-the-badge&labelColor=0B1020" alt="Shipped to Apache, Python, Netty, Google and Elastic projects" />
 </p>
 
@@ -70,26 +73,31 @@ Every typing change is verified the same way before it goes out: `stubtest` agai
 
 | Project | Merged | In review |
 | --- | ---: | ---: |
-| [Apache Camel](https://github.com/apache/camel/pulls?q=is%3Apr+author%3ADhairya-007) | 120 | — |
+| [Apache Camel](https://github.com/apache/camel/pulls?q=is%3Apr+author%3ADhairya-007) | 130 | — |
 | [drift](https://github.com/simolus3/drift/pulls?q=is%3Apr+author%3ADhairya-007) | 5 | — |
 | [typeshed](https://github.com/python/typeshed/pulls?q=is%3Apr+author%3ADhairya-007) | 4 | 4 |
+| [Apache Superset](https://github.com/apache/superset/pulls?q=is%3Apr+author%3ADhairya-007) | 4 | 1 |
 | [the PEPs](https://github.com/python/peps/pulls?q=is%3Apr+author%3ADhairya-007) | 3 | — |
 | [Netty](https://github.com/netty/netty/pulls?q=is%3Apr+author%3ADhairya-007) | 2 | — |
 | [Micronaut](https://github.com/micronaut-projects/micronaut-core/pulls?q=is%3Apr+author%3ADhairya-007) | 2 | 2 |
 | [Elasticsearch](https://github.com/elastic/elasticsearch/pulls?q=is%3Apr+author%3ADhairya-007) | 1 | 1 |
-| [more-itertools](https://github.com/more-itertools/more-itertools/pulls?q=is%3Apr+author%3ADhairya-007) | 1 | 1 |
 | [shelf](https://github.com/dart-lang/shelf/pulls?q=is%3Apr+author%3ADhairya-007) | 1 | 1 |
+| [more-itertools](https://github.com/more-itertools/more-itertools/pulls?q=is%3Apr+author%3ADhairya-007) | 1 | — |
 | [Quarkus](https://github.com/quarkusio/quarkus/pulls?q=is%3Apr+author%3ADhairya-007) | 1 | — |
 | [Home Assistant](https://github.com/home-assistant/core/pulls?q=is%3Apr+author%3ADhairya-007) | 1 | — |
 | [native](https://github.com/dart-lang/native/pulls?q=is%3Apr+author%3ADhairya-007) | 1 | — |
+| [Apache Libcloud](https://github.com/apache/libcloud/pulls?q=is%3Apr+author%3ADhairya-007) | 1 | — |
+| [PyIceberg](https://github.com/apache/iceberg-python/pulls?q=is%3Apr+author%3ADhairya-007) | 1 | — |
+| [Apache APISIX](https://github.com/apache/apisix/pulls?q=is%3Apr+author%3ADhairya-007) | 1 | — |
+| [Apache Dubbo](https://github.com/apache/dubbo/pulls?q=is%3Apr+author%3ADhairya-007) | — | 2 |
 | [CPython](https://github.com/python/cpython/pulls?q=is%3Apr+author%3ADhairya-007) | — | 1 |
 | [better-ajv-errors](https://github.com/atlassian/better-ajv-errors/pulls?q=is%3Apr+author%3ADhairya-007) | — | 2 |
 | [eslint-plugin-vitest](https://github.com/vitest-dev/eslint-plugin-vitest/pulls?q=is%3Apr+author%3ADhairya-007) | — | 2 |
 | [intl (dart-lang/i18n)](https://github.com/dart-lang/i18n/pulls?q=is%3Apr+author%3ADhairya-007) | — | 1 |
 | [dart-lang/tools](https://github.com/dart-lang/tools/pulls?q=is%3Apr+author%3ADhairya-007) | — | 1 |
-| **Total** | **142** | **16** |
+| **Total** | **159** | **18** |
 
-Every PR is public and verifiable: [all merged](https://github.com/search?q=author%3ADhairya-007+is%3Apr+is%3Amerged+-user%3ADhairya-007&type=pullrequests) · [all in review](https://github.com/search?q=author%3ADhairya-007+is%3Apr+is%3Aopen+-user%3ADhairya-007&type=pullrequests). Counts as of **25 Nov 2026**.
+Every PR is public and verifiable: [all merged](https://github.com/search?q=author%3ADhairya-007+is%3Apr+is%3Amerged+-user%3ADhairya-007&type=pullrequests) · [all in review](https://github.com/search?q=author%3ADhairya-007+is%3Apr+is%3Aopen+-user%3ADhairya-007&type=pullrequests). Counts as of **12 Dec 2026**.
 
 ---
 
@@ -130,7 +138,7 @@ The agent systems I build at work live in a private codebase, so here are the sa
 
 I'm a **full-stack engineer** at **Halma plc**, building the whole path: PostgreSQL schemas and NestJS services at the back, Kafka and Redis in the middle, Angular and Next.js dashboards at the front, and Docker/Kubernetes underneath it all.
 
-Outside of work, I do two things. I **contribute upstream** — 142 changes merged into Apache Camel, Elasticsearch, Netty, Quarkus, Home Assistant and the Python and Dart ecosystems, all of one kind: the defect a project's own tooling cannot see. And I **maintain libraries** that fill a gap I hit myself — [lattice](https://github.com/Dhairya-007/lattice), a data grid for Flutter that doesn't need a licence key, and [datagrid-core](https://github.com/Dhairya-007/datagrid-core), the same engine headless for TypeScript.
+Outside of work, I do two things. I **contribute upstream** — 159 changes merged into Apache Camel, Apache Superset, Elasticsearch, Netty, Quarkus, Home Assistant and the Python and Dart ecosystems, all of one kind: the defect a project's own tooling cannot see. And I **maintain libraries** that fill a gap I hit myself — [lattice](https://github.com/Dhairya-007/lattice), a data grid for Flutter that doesn't need a licence key, and [datagrid-core](https://github.com/Dhairya-007/datagrid-core), the same engine headless for TypeScript.
 
 The half of my day job I'm most interested in is **AI in the engineering loop**. I've built a custom **LLM agent harness** and **n8n** automation that my team uses daily, and I work with RAG, vector search and agentic frameworks like BMAD and GSD. Not models — systems: the orchestration, the tool layer, the retrieval, and the glue that makes an agent useful instead of impressive.
 
@@ -355,7 +363,9 @@ flowchart LR
 | Project | What it is | Stack | Links |
 | --- | --- | --- | --- |
 | **lights-out** | Formula 1 races replayed in the browser in 3D, with real engine sound, team radio, and the race story found automatically from timing data. | Three.js · Web Audio · OpenF1 | [Live](https://dhairya-007.github.io/lights-out/) · [Code](https://github.com/Dhairya-007/lights-out) |
+| **toolbay** | 100 image, video, maths and developer tools that run entirely on your machine, in a browser tab or as a desktop app. No uploads, no account, no file size limit. | TypeScript · Rust | [Live](https://toolbay.dev) · [Code](https://github.com/Dhairya-007/toolbay) |
 | **billber** | Split shared expenses in three taps. No account, no server, works offline. | TypeScript · PWA | [Code](https://github.com/Dhairya-007/billber) |
+| **apexline** | An open-source mobile racing game in Unity 6. MIT code and CC0/CC-BY assets only, with the licence rule enforced in CI so the whole game stays forkable. | Unity 6 · C# | [Code](https://github.com/Dhairya-007/apexline) |
 | **ochre-pass-rally** | A 3D rally game in Python: career mode, AI rivals, online multiplayer, four generated stages, physically based rendering. | Python · Panda3D | [Code](https://github.com/Dhairya-007/ochre-pass-rally) |
 | **Detonate the Bomb** | A browser puzzle game: 50 hand-built levels, instruction-driven gameplay, timer, scoring and level progression, all client-side. | Next.js · TypeScript · CSS3 | [Live](https://detonatebomb.netlify.app/) · [Code](https://github.com/Dhairya-007/detonator) |
 | **Portfolio** | A single-page portfolio built as a Formula 1 racing dashboard — 10+ custom animations, dynamic gauges, interactive navigation, responsive to phone width. | Next.js · TypeScript · CSS animations | [Live](https://dhairyaoza007.netlify.app/) · [Code](https://github.com/Dhairya-007/portfolio) |
@@ -522,9 +532,10 @@ flowchart LR
 ## 🌱 Right now
 
 - 🧮 **Growing [lattice](https://github.com/Dhairya-007/lattice) past 1.0.** A web demo, more grid features, and the long tail of things people actually need from a data grid once they start using it in anger.
-- 🌍 **Contributing upstream, one CI blind spot at a time.** 142 changes merged into Apache Camel, Elasticsearch, Quarkus, Home Assistant, typeshed, the PEPs, Netty, Micronaut, more-itertools, drift and the Dart SDK repos — each one a defect the project's own linters and test suites could not reach — and 16 more in review.
+- 🌍 **Contributing upstream, one CI blind spot at a time.** 159 changes merged into Apache Camel, Superset, Libcloud, PyIceberg, APISIX, Elasticsearch, Quarkus, Home Assistant, typeshed, the PEPs, Netty, Micronaut, more-itertools, drift and the Dart SDK repos — each one a defect the project's own linters and test suites could not reach — and 18 more in review.
 - 🤖 **Building agentic tooling into daily engineering.** n8n orchestration, a custom LLM agent harness, and frameworks like BMAD and GSD — the goal is an agent that reliably finishes a task, not one that demos well.
 - 🔍 **Going deeper on RAG and retrieval.** Chunking strategies, hybrid search and rank fusion, and how much context is actually worth paying for — most of it ends up in [rag-service](https://github.com/Dhairya-007/rag-service).
+- 🏎️ **Building [apexline](https://github.com/Dhairya-007/apexline).** A mobile racing game in Unity 6 that anyone can fork and ship: arcade handling with weight, and only CC0/CC-BY assets, checked in CI.
 - 📡 **Growing SyncIT past its MVP.** Two product variants on one Melos monorepo, a shared core package, a log-parsing SDK, and the device communication layer underneath both.
 - ⚙️ **Scaling the backend.** Event-driven architecture, concurrency and fault tolerance, for when sensor data arrives faster than one service can handle.
 
