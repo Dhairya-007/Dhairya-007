@@ -114,6 +114,7 @@ Libraries I build and keep, not demos. Both grid projects exist for the same rea
 
 <p align="left">
   <a href="https://pub.dev/packages/lattice_core"><img alt="lattice_core on pub.dev" src="https://img.shields.io/pub/v/lattice_core.svg?label=lattice_core&color=0175C2&style=for-the-badge" /></a>
+  <a href="https://pub.dev/packages/lattice_flutter"><img alt="lattice_flutter on pub.dev" src="https://img.shields.io/pub/v/lattice_flutter.svg?label=lattice_flutter&color=02569B&style=for-the-badge" /></a>
   <img alt="MIT" src="https://img.shields.io/badge/licence-MIT-0E7C6B?style=for-the-badge" />
   <img alt="Dart" src="https://img.shields.io/badge/Dart_3.8+-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
   <img alt="Flutter" src="https://img.shields.io/badge/Flutter_3.47+-02569B?style=for-the-badge&logo=flutter&logoColor=white" />
@@ -121,7 +122,7 @@ Libraries I build and keep, not demos. Both grid projects exist for the same rea
 
 Flutter's data grid story is Syncfusion and friends — powerful, and gated behind a paid licence. **lattice** does the hard parts and asks for nothing: frozen columns, multi-column sorting, a filter row, grouping with subtotals, tree rows, virtual scrolling, range selection, inline editing and CSV export. No licence key, no paid tier, no evaluation banner.
 
-**[pub.dev](https://pub.dev/packages/lattice_core)** · **[Code](https://github.com/Dhairya-007/lattice)** · MIT
+**[lattice_core](https://pub.dev/packages/lattice_core)** (engine) · **[lattice_flutter](https://pub.dev/packages/lattice_flutter)** (widgets) · **[Code](https://github.com/Dhairya-007/lattice)** · MIT
 
 ### ⚙️ [datagrid-core](https://github.com/Dhairya-007/datagrid-core) · the same engine, headless, for TypeScript
 
